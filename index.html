@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MV Tecidos — tecidos estampados e bases para moda praia, resort e vestuário leve.">
+  <title>MV Tecidos | Estampas e possibilidades</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#26332d;--muted:#68756d;--cream:#f7f5ef;--sand:#e8e1d4;--green:#294b3c;--coral:#c96d55}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:#fff;color:var(--ink);font-family:"DM Sans",sans-serif}
+    a{color:inherit;text-decoration:none}.topbar{height:76px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;background:#fff}
+    .brand{font-size:1.35rem;font-weight:700;letter-spacing:.12em}.brand small{display:block;font-size:.58rem;letter-spacing:.24em;font-weight:500;color:var(--muted);margin-top:3px}
+    nav{display:flex;gap:30px;font-size:.82rem;color:#4e5b53}nav a:hover{color:var(--coral)}
+    .hero{min-height:640px;display:grid;grid-template-columns:1fr 1fr;background:var(--cream)}
+    .hero-copy{padding:10vw 7vw 8vw 10vw;display:flex;flex-direction:column;justify-content:center}
+    .eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:.68rem;color:var(--coral);font-weight:700}
+    h1,h2,h3{font-family:"Playfair Display",serif;font-weight:500}
+    h1{font-size:clamp(2.8rem,5.4vw,5.5rem);line-height:1.02;margin:22px 0 20px;max-width:560px}
+    .hero-copy p{font-size:1rem;line-height:1.8;color:var(--muted);max-width:440px;margin:0 0 30px}
+    .cta{display:inline-flex;align-items:center;justify-content:center;background:var(--green);color:white;padding:15px 24px;border-radius:2px;font-size:.82rem;letter-spacing:.04em;width:max-content;transition:.2s}
+    .cta:hover{background:#1c382b;transform:translateY(-2px)}.hero-image{min-height:640px;overflow:hidden}.hero-image img{width:100%;height:100%;object-fit:cover;display:block}
+    .intro{padding:85px 8vw 70px;text-align:center;background:#fff}.intro h2{font-size:clamp(2rem,3.4vw,3.2rem);margin:12px auto 18px}.intro p{max-width:680px;margin:0 auto;color:var(--muted);line-height:1.8}
+    .products{padding:25px 7vw 95px;background:var(--cream)}.section-head{text-align:center;margin:0 auto 42px}.section-head h2{font-size:clamp(2rem,3.5vw,3rem);margin:12px 0}
+    .product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1320px;margin:auto}
+    .product{background:#fff}.product img{width:100%;height:290px;object-fit:cover;display:block}.product-info{padding:22px 20px 25px}.product h3{font-size:1.35rem;margin:0 0 8px}.product p{font-size:.85rem;line-height:1.6;color:var(--muted);margin:0}
+    .gallery{padding:90px 7vw}.gallery-head{text-align:center;margin-bottom:38px}.gallery-head h2{font-size:clamp(2rem,3.5vw,3rem);margin:10px 0}
+    .gallery-grid{display:grid;grid-template-columns:1.1fr .9fr 1fr;grid-auto-rows:260px;gap:14px;max-width:1320px;margin:auto}
+    .gallery-grid figure{margin:0;overflow:hidden}.gallery-grid figure:first-child{grid-row:span 2}.gallery-grid figure:nth-child(4){grid-column:span 2}
+    .gallery-grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}.gallery-grid figure:hover img{transform:scale(1.035)}
+    .contact{background:var(--green);color:#fff;padding:76px 8vw;text-align:center}.contact .eyebrow{color:#e8b19f}.contact h2{font-size:clamp(2.1rem,4vw,3.6rem);margin:14px 0}.contact p{color:#e0e8e2;line-height:1.7;margin:0 auto 26px;max-width:600px}.contact .cta{background:#fff;color:var(--green)}
+    footer{padding:25px 7vw;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:.75rem}
+    @media(max-width:900px){.hero{grid-template-columns:1fr}.hero-copy{padding:70px 8vw}.hero-image{min-height:480px;max-height:620px}.product-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:230px}.gallery-grid figure:first-child{grid-row:span 1}.gallery-grid figure:nth-child(4){grid-column:span 2}}
+    @media(max-width:560px){.topbar{height:auto;padding:20px 6vw;align-items:flex-start}.brand{font-size:1.15rem}nav{gap:12px;flex-wrap:wrap;justify-content:flex-end;font-size:.72rem;max-width:180px}.hero-copy{padding:58px 7vw}.hero-image{min-height:420px}.intro{padding:65px 7vw}.products{padding:20px 6vw 65px}.product-grid{grid-template-columns:1fr 1fr;gap:10px}.product img{height:190px}.product-info{padding:16px 13px}.product h3{font-size:1.12rem}.product p{font-size:.78rem}.gallery{padding:65px 6vw}.gallery-grid{grid-auto-rows:170px;gap:9px}footer{flex-direction:column;text-align:center}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">MV TECIDOS<small>ESTAMPADOS • BASES • CRIAÇÃO</small></a>
+    <nav aria-label="Navegação principal">
+      <a href="#tecidos">Tecidos</a><a href="#inspiracoes">Inspirações</a><a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">MV Tecidos</span>
+        <h1>Tecidos estampados MV.</h1>
+        <p>Gloss acetinado com elastano, Fourway fosco, Tricoline Sublime e Cambraia Sublime.</p>
+        <a class="cta" href="#tecidos">Conheça os tecidos</a>
+      </div>
+      <div class="hero-image"><img src="assets/editorial-pareo-piscina.jpg" alt="Pareô estampado em cenário de piscina"></div>
+    </section>
+
+    <section class="intro">
+      <span class="eyebrow">Coleção de tecidos</span>
+      <h2>Tecidos e aplicações</h2>
+      <p>Moda praia, pareôs, lenços, camisas e blusas leves.</p>
+    </section>
+
+    <section class="products" id="tecidos">
+      <div class="section-head"><span class="eyebrow">Bases e aplicações</span><h2>Tecidos MV</h2></div>
+      <div class="product-grid">
+        <article class="product">
+          <img src="assets/pareo-floral-modelo.webp" alt="Pareô estampado floral">
+          <div class="product-info"><h3>Gloss acetinado com elastano</h3><p>Lenços e pareôs.</p></div>
+        </article>
+        <article class="product">
+          <img src="assets/pareo-petit-poa.webp" alt="Pareô estampado de poá">
+          <div class="product-info"><h3>Fourway fosco</h3><p>Lenços.</p></div>
+        </article>
+        <article class="product">
+          <img src="assets/camisa-estampada.webp" alt="Camisa feminina em tecido estampado">
+          <div class="product-info"><h3>Tricoline Sublime</h3><p>Camisas e blusas.</p></div>
+        </article>
+        <article class="product">
+          <img src="assets/tunica-estampada.webp" alt="Blusa leve estampada">
+          <div class="product-info"><h3>Cambraia Sublime</h3><p>Camisas e blusas leves.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery" id="inspiracoes">
+      <div class="gallery-head"><span class="eyebrow">MV Tecidos</span><h2>Estampas MV</h2></div>
+      <div class="gallery-grid">
+        <figure><img src="assets/look-resort-estampado.webp" alt="Look estampado em ambiente de resort"></figure>
+        <figure><img src="assets/vestido-verao-colorido.webp" alt="Vestido colorido estampado"></figure>
+        <figure><img src="assets/detalhe-estampa-floral.jpg" alt="Detalhe de tecido floral estampado"></figure>
+        <figure><img src="assets/colecao-tecidos-estampados.webp" alt="Variedade de tecidos estampados"></figure>
+        <figure><img src="assets/pareo-estampa-verde.webp" alt="Lenço estampado em tons de verde"></figure>
+        <figure><img src="assets/tecido-floral-rosa.webp" alt="Tecido branco com pequenas flores rosas"></figure>
+        <figure><img src="assets/vestido-estampa-geometrica.webp" alt="Vestido longo com estampa colorida"></figure>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <span class="eyebrow">MV Tecidos</span>
+      <h2>Contato</h2>
+      <p>MV Tecidos — atendimento comercial.</p>
+      <a class="cta" href="https://wa.me/5511999195195?text=Ol%C3%A1%2C%20gostaria%20de%20conhecer%20os%20tecidos%20da%20MV%20Tecidos." target="_blank" rel="noopener">Fale com Lupa pelo WhatsApp</a>
+    </section>
+  </main>
+  <footer><span>MV Tecidos</span><span>© 2026 MV Tecidos</span></footer>
+</body>
+</html>
